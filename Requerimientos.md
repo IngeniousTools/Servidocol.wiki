@@ -1,0 +1,7 @@
+Prioridades de los requerimientos.
+
+![Prioridades](https://wcpyba-bn1305.files.1drv.com/y4m5ntp-oe2F8XHzBwzBZ3wehb64jE8j5x3TdahH_YYTJe_rT1U4EBhsFzxkCOPD3vs8RFQryfIP0J7Vy-Nh7mXxxEjnZcI-VYrJW5HrXTbGidnWXtrYffpkoDeaVxKam6QhtCWxK6FugPgIikKn_4o2hhaa_gvjYdUfNhmZGrpEnUaY1FTlsM05291ru6wGaA6jRLLrishpkimAJIC_RPRhA?width=344&height=135&cropmode=none)
+
+Login
+![Login](https://wcpzba-bn1305.files.1drv.com/y4mpi1_iJlNZr6qNWXxAYpmjSpqDz7lnqHTV4XTsHt5fqDTG1CIP8h2A0KtsD6fLFPi9JkB5W_fFwKgHxRG5h8az2KzJffdDHqZdBFsolrBTxKeicf0Q88lkF1B3bpedRj65gKPRAFQNRrmx1ONgsEZgV3EcB8UhzYus0Kf5VQCz3pHmtMrPg90gwmEo3f0yhNxdg59CyWJdJMmOsf02HMB2Q?width=449&height=536&cropmode=none)
+
