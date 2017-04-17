@@ -1,0 +1,3 @@
+El manejo de la interfaz se manejará con sistema de grilla de 12 columnas, framework Bootstrap 3.3.7
+
+![Grilla](https://wcpdba-bn1305.files.1drv.com/y4mcal8AE6nXz825Bs79465x63TFumIzCRxd1vwdEk8SFpdN7QhkeYM4p9-E0LMEvvtK0FyxXfwh7g_3KzjJbcpi8aout3ms74UUFK7CQWTqBRkAl9dLlMIRBm3VjAVDQdGBGzOWRtRwe3Wuvht9p7DTHEZSWtHnTloY703xq4Tg9W7c8c5p_o0oxRVVBKu56K6n4gJ25CSUTmhSmU9eyXTBw?width=2834&height=1600&cropmode=none)
